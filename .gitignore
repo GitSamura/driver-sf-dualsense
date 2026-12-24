@@ -1,0 +1,26 @@
+# Build artifacts / local toolchain
+/bin/
+/build/
+/tools/zig*/
+/tools/vgmstream*/
+*.dll
+*.exe
+*.zip
+*.pdb
+*.log
+
+# Game files, extracted assets and local configuration
+Driver.exe
+WWiseDefault.pck
+*.pck
+*.wem
+*.wav
+*.fchunk
+/assets/
+/logs/
+/backup/
+*.settings-tmp
+*.settings-backup
+*.local.ini
+.DS_Store
+Thumbs.db

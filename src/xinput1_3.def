@@ -1,0 +1,11 @@
+LIBRARY XINPUT1_3
+EXPORTS
+ XInputGetState=proxy_get_state@8 @2
+ XInputSetState=proxy_set_state@8 @3
+ XInputGetCapabilities=proxy_get_caps@12 @4
+ XInputEnable=proxy_enable@4 @5
+ XInputGetDSoundAudioDeviceGuids=proxy_audio@12 @6
+ XInputGetBatteryInformation=proxy_battery@12 @7
+ XInputGetKeystroke=proxy_keystroke@12 @8
+
+ DriverDualSensePhysicalActive=proxy_physical_ready@0 @9
